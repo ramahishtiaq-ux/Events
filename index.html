@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript All Events</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>JavaScript Events Practice</h1>
+
+    <h2>1. Mouse Events</h2>
+
+    <button id="clickBtn">Click Me</button>
+    <button id="doubleBtn">Double Click</button>
+
+    <div id="mouseBox">
+        Move your mouse here!
+    </div>
+
+    <p id="mouseResult"></p>
+
+    <h2>2. Keyboard Events</h2>
+
+    <input type="text" id="keyboardInput" placeholder="Press any key">
+    <p id="keyboardResult"></p>
+
+    <h2>3. Form Events</h2>
+
+    <form id="myForm">
+
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <select id="course">
+            <option value="">Select Course</option>
+            <option value="BSCS">BSCS</option>
+            <option value="BSIT">BSIT</option>
+            <option value="BBA">BBA</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Submit Form</button>
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+    <p id="formResult"></p>
+
+    <h2>4. Focus Events</h2>
+
+    <input type="text" id="focusInput" placeholder="Click inside this input">
+    <p id="focusResult"></p>
+
+    <h2>5. Clipboard Events</h2>
+
+    <textarea id="clipboardInput" placeholder="Write something and copy, cut or paste it"></textarea>
+    <p id="clipboardResult"></p>
+
+    <h2>6. Drag and Drop Events</h2>
+
+    <div id="dragItem" draggable="true">
+        Drag Me
+    </div>
+
+    <div id="dropBox">
+        Drop Here
+    </div>
+
+    <p id="dragResult"></p>
+
+    <h2>7. Pointer Events</h2>
+
+    <div id="pointerBox">
+        Move or click your pointer here!
+    </div>
+
+    <p id="pointerResult"></p>
+
+    <h2>8. Touch Events</h2>
+
+    <div id="touchBox">
+        Touch This Box
+    </div>
+
+    <p id="touchResult"></p>
+
+    <h2>9. Window Events</h2>
+
+    <p id="windowResult"></p>
+
+    <h2>10. Scroll Event</h2>
+
+    <div class="scrollSpace">
+        Scroll the page to see the event!
+    </div>
+
+    <h2>11. Event Log</h2>
+
+    <button id="clearBtn">Clear Log</button>
+    <ul id="eventLog"></ul>
+
+</body>
+</html>
